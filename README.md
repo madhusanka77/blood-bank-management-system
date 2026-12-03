@@ -1,5 +1,9 @@
 # 🩸 Blood Bank Management System
 
+## 🌐 Live Demo
+
+[Live Demo](https://blood-bank-management-system-livid.vercel.app/)
+
 A comprehensive web-based blood bank management system that connects blood donors, hospitals, and blood bank administrators to facilitate efficient blood donation and distribution.
 
 ## 📋 Table of Contents
